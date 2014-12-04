@@ -1,0 +1,39 @@
+优先级高的模块优先被执行
+
+*0 - 9999传感器模块* 
+
+|pulsewidth|0|
+|rhexrc|500|
+|encreader|1000|
+|spdfilter|1500|
+|stallsensor|2500|
+|slopeestimator|2500|
+|Filter|3000|
+
+*10000 - 19999用户定义的控制器模块*
+
+*20000 - 24999库的行为控制器模块*
+
+|startupmachine|20000|
+|calibmachine|21000|
+|sitmachine|22000|
+|standmachine|22000|
+|walkmachine|22000|
+|rhexwalker|22000|
+
+*25000 - 29999库的低级控制器模块*
+
+|MotorControl|25000|
+|poscontrol|25000|
+
+*30000 - 39999执行模块*
+
+|analogout|30000|
+
+*40000 - 44999记录模块*
+
+|datalogger|40000|
+|rhexlogger|40000|
+|*其他模块*|*45000 -*|
+
+// Filter MotorControl  没有模块名
