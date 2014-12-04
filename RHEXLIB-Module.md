@@ -4,7 +4,7 @@
 
 下图为一个模块的生命周期示意图：
 
-![模块的三个状态及其转换](/baidut/rhexapod/wiki/RHexLib-ModuleState.png)
+![模块的三个状态及其转换](/baidut/rhexapod/wiki/images/RHexLib-ModuleState.png)
 
 RHexLib对模块的管理类似操作系统的进程管理，模块的三个状态可以对应地看做进程的阻塞、就绪、执行状态。同时也存在着以下区别：
 
