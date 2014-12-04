@@ -34,6 +34,7 @@
 
 |datalogger|40000|
 |rhexlogger|40000|
-|*其他模块*|*45000 -*|
+
+*45000 -其他模块*
 
 // Filter MotorControl  没有模块名
