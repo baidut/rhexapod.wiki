@@ -23,6 +23,7 @@ const double posSwap [NUM_STATES][NUM_SERVOS] = {
 };
 ```
 初始时六足偶数号在前（进入支撑相），奇数号在后（离开地面进入摆动相）。准备进入第一个状态。
+
 ![](/baidut/rhexapod/wiki/images/initState.png)
 ```C++
 double  pos[NUM_SERVOS] = {
@@ -124,5 +125,6 @@ int main() {
 }
 ```
 仿真结果如下：
-![直走仿真](/baidut/rhexapod/wiki/images/Alternate tripod gait_forward.png)
-![旋转仿真](/baidut/rhexapod/wiki/images/Alternate tripod gait_turnLeft.png)
+
+![直走仿真](/baidut/rhexapod/wiki/images/gait_forward.gif)
+![旋转仿真](/baidut/rhexapod/wiki/images/gait_turnLeft.gif)
