@@ -26,7 +26,7 @@ const double posSwap [NUM_STATES][NUM_SERVOS] = {
 ```
 初始时六足偶数号在前（进入支撑相），奇数号在后（离开地面进入摆动相）。准备进入第一个状态。
 
-![](/baidut/rhexapod/wiki/images/initState.PNG)
+![](/baidut/rhexapod/wiki/images/initState.png)
 
 ```C++
 double  pos[NUM_SERVOS] = {
