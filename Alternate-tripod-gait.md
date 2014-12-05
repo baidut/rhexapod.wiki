@@ -9,9 +9,7 @@
 奇数号足构成的三脚架和偶数号足三脚架相互交替进行支撑相和摆动相的切换
 
 足沿着轴摆动时，我们把处于支撑相的这段叫做小摆(smallSwap)，把处于摆动相的这段叫做大摆(bigSwap)。
-
 ![](/baidut/rhexapod/wiki/images/swap.png)
-
 ```C++
 #define RATE 		1.0/6  // 小摆占圆周的比率
 #define smallSwap	2 * M_PI * RATE
@@ -25,9 +23,7 @@ const double posSwap [NUM_STATES][NUM_SERVOS] = {
 };
 ```
 初始时六足偶数号在前（进入支撑相），奇数号在后（离开地面进入摆动相）。准备进入第一个状态。
-
 ![](/baidut/rhexapod/wiki/images/initState.png)
-
 ```C++
 double  pos[NUM_SERVOS] = {
 	-smallSwap/2,+smallSwap/2,-smallSwap/2,
@@ -127,3 +123,6 @@ int main() {
 	return 0;
 }
 ```
+仿真结果如下：
+![直走仿真](/baidut/rhexapod/wiki/images/Alternate tripod gait_forward.png)
+![旋转仿真](/baidut/rhexapod/wiki/images/Alternate tripod gait_turnLeft.png)
